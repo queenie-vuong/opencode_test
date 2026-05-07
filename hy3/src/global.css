@@ -1,0 +1,71 @@
+:root {
+  --bg-primary: #0f0f0f;
+  --bg-secondary: #1a1a2e;
+  --accent: #ff2a6d;
+  --accent-secondary: #05d9e8;
+  --text-primary: #e0e0e0;
+  --text-secondary: #8a8a8a;
+  --font-heading: 'Rampart One', cursive;
+  --font-body: 'Syne', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at 20% 50%, rgba(255, 42, 109, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(5, 217, 232, 0.06) 0%, transparent 50%),
+    var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(rgba(255, 42, 109, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 42, 109, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 4px;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg-primary);
+}

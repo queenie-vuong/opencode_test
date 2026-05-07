@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #2563eb;
+  --card: #ffffff;
+  --card-foreground: #0a0a0a;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+[data-theme="minimal"] {
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #2563eb;
+  --card: #ffffff;
+  --card-foreground: #0a0a0a;
+}
+
+[data-theme="paper"] {
+  --background: #fdfbf7;
+  --foreground: #1a1814;
+  --muted: #78716c;
+  --border: #d6d3d1;
+  --accent: #b45309;
+  --card: #faf8f4;
+  --card-foreground: #1a1814;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Source Serif 4', Georgia, serif;
+}
+
+[data-theme="retro"] {
+  --background: #2d2520;
+  --foreground: #fef3c7;
+  --muted: #a8a29e;
+  --border: #57534e;
+  --accent: #f97316;
+  --card: #3d3530;
+  --card-foreground: #fef3c7;
+  --font-sans: 'Space Mono', monospace;
+  --font-mono: 'Space Mono', monospace;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+  color: var(--accent);
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+button, .btn {
+  transition: all 0.2s ease;
+}
